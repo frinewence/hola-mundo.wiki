@@ -5,3 +5,6 @@ Listado de características:
 
 # título 1
 Contenido del título 1
+
+## subtítulo 1.1
+Contenido del subtítulo 1.1
